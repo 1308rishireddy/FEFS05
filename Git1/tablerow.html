@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Table Exam</title>
+    <style>
+        table{
+            width:80%;
+            margin:30px;
+            border-collapse:collapse;
+            text-align: center;
+            font-size:20px;
+            border:2px solid black;
+        }
+        th,td{
+            border:2px solid black;
+            padding:15px;
+        }
+            thead {
+            background-color: #e5f1ed;
+            color: black;
+            }
+            thead th {
+            color: #164f40;
+        }
+            tbody {
+            background-color: #f0f7f5;
+     }
+            tfoot {
+            background-color: #fdeaea;
+            color: brown;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+        <h2 style="color:#164f40;text-align: center;">Train Timetable</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th rowspan="2">Train</th>
+                    <th colspan="2">Timings</th>
+                    <th rowspan="2">Platform</th>
+                </tr>
+                <tr>
+                    <th>Arrival</th>
+                    <th>Departure</th>
+                </tr>
+                <tbody>
+                    <tr>
+                        <td>12701</td>
+                        <td>06:10</td>
+                        <td>06:15</td>
+                        <td rowspan="2">Daily</td>
+                    </tr>
+                    <tr>
+                        <td>12702</td>
+                        <td>18:40</td>
+                        <td>18:45</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="4">Note: Platform numbers may change</td>
+                    </tr>
+                </tfoot>
+            </thead>
+        </table>
+</body>
+</html>
